@@ -17,14 +17,6 @@ I enjoy exploring how technology works and building things and i'm currently foc
 - 💡 Entrepreneurial at heart — always thinking about the next big idea.
 - 🌍 Interested in education, languages, fashion and building businesses.
 
-### 🎯 What's next?
-
-- Master manual testing and ISTQB fundamentals.
-- Build automation projects using Python and Playwright.
-- Get hands-on with SQL, PostgreSQL and API testing.
-- Land my first role in QA engineering.
-- Eventually bridge the gap between technology and business through Product Management.
-
 ### 🛠️ Tech I'm Exploring
 
 `Python` `Playwright` `SQL` `PostgreSQL` `Postman` `Git` `GitHub` `AWS` `Cisco`
@@ -32,6 +24,7 @@ I enjoy exploring how technology works and building things and i'm currently foc
 ### 📂 Featured Projects
 
 A collection of things I've built, experimented with and learned along the way. More coming soon!😭
+
 
 ---
 
