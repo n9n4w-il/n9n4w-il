@@ -1,7 +1,5 @@
 ## Hi, I'm Nawal 👋
 
-<!--
-
 ### Tech enthusiast | Aspiring QA Engineer | Life-long learner 🚀
 
 Welcome to my corner of GitHub!
@@ -39,4 +37,3 @@ A collection of things I've built, experimented with and learned along the way. 
 
 
 
--->
