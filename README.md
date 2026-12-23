@@ -1,6 +1,6 @@
 ## Hi, I'm Nawal 👋
 
-### Tech enthusiast | Aspiring QA Engineer | Life-long learner 🚀
+### Tech enthusiast | QA Engineer
 
 Welcome to my corner of GitHub!
 
